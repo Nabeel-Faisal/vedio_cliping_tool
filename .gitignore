@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+env/
+.env
+.venv
+
+# Video/Audio output files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.wav
+*.mp3
+*.aac
+
+# Output directories (keep structure, exclude content)
+output_files/clips/*
+output_files/reels/*
+output_files/audio/*
+data/clips/*
+data/reels/*
+data/audio/*
+
+# Keep directory structure
+!output_files/clips/.gitkeep
+!output_files/reels/.gitkeep
+!output_files/audio/.gitkeep
+!data/clips/.gitkeep
+!data/reels/.gitkeep
+!data/audio/.gitkeep
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
